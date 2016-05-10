@@ -1,1 +1,1 @@
-Welcome to the riotapichallenge2k16 wiki!
+You may be looking for the [install instructions](https://github.com/jkchen2/Discrank/wiki/How-To-Install).
