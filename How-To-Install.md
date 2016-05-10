@@ -28,7 +28,9 @@ requests: pip install requests`
 ```
 1. Locate config.json (this is in the config folder.
 
-2. Add your token and your user id (type \@<your username> to find your user ID). (If you want multiple IDs, you can separate them with a comma.
+2. Add your token and your user id (type \@<your username> to find your user ID). 
+
+(If you want multiple IDs, you can separate them with a comma.
 
 3. You can change your command invokers accordingly.
 ```
@@ -47,7 +49,9 @@ To obtain your token:
 Riot API Key:
 
 ```
-1. Log on to https://developer.riotgames.com/ and scroll down to obtain your own Riot API key.
+1. Log on to https://developer.riotgames.com/ and scroll down to obtain your
+
+own Riot API key.
 
 2. Open discrank.py.json and copy the key into the field given.
 ```
